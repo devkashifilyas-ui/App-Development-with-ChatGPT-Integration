@@ -134,16 +134,3 @@ To change the brand color, update the CSS variable:
   --purple: #6C47FF;  /* Change this to any hex color */
 }
 ```
-
----
-
-## License
-
-MIT — free to use, modify, and distribute.
-
----
-
-## Author
-
-Built as a proposal demo for an Upwork AI app development project.  
-Demonstrates full-stack AI integration capability: UI design, API integration, UX polish, and production architecture planning.
